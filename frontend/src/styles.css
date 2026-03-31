@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 196 82% 35%;
+  --primary-strong: 196 82% 30%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 38% 94%;
+  --secondary-strong: 210 34% 90%;
+  --secondary-foreground: 222 47% 18%;
+  --muted: 210 36% 94%;
+  --muted-foreground: 215 16% 42%;
+  --input: 0 0% 100%;
+  --border: 214 31% 88%;
+  --ring: 196 82% 35%;
+  --destructive: 0 72% 49%;
+  --destructive-strong: 0 72% 44%;
+  --destructive-foreground: 0 0% 100%;
+  --destructive-soft: 0 90% 96%;
+  --destructive-foreground-soft: 0 63% 41%;
+  --success-soft: 146 52% 94%;
+  --success-foreground: 160 84% 24%;
+  --warning-soft: 42 100% 94%;
+  --warning-foreground: 30 82% 32%;
+  --info-soft: 198 100% 94%;
+  --info-foreground: 200 88% 34%;
+  color: hsl(var(--foreground));
+  background:
+    radial-gradient(circle at top, rgba(11, 116, 149, 0.14), transparent 28%),
+    linear-gradient(180deg, #f8fbfd 0%, #eef4f8 100%);
+  font-family: "Manrope", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  background:
+    radial-gradient(circle at top, rgba(11, 116, 149, 0.14), transparent 28%),
+    linear-gradient(180deg, #f8fbfd 0%, #eef4f8 100%);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(8, 145, 178, 0.18);
+}
